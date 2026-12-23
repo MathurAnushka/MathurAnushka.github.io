@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anushka Mathur</title>
-<meta name="claude:search" content="Personal academic website of Anushka Mathur, a PhD student at the University of Technology Sydney working on health state valuation. One page with research, publications, software, talks, experience, contact links and a button to download the CV as a PDF. Burgundy and saffron, opening with a short bio beside a portrait photo. Also: homepage, portfolio, online CV.">
+<meta name="claude:search" content="Personal academic website of Anushka Mathur, a PhD student at the University of Technology Sydney working on health state valuation. One page with research projects, publications, conference presentations, a link to a digital readiness survey, experience, contact links and a button to download the CV as a PDF. Burgundy and saffron, opening with a short bio beside a portrait photo. Also: homepage, portfolio, online CV.">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1b0a11);--ink:light-dark(#2a1018,#fbeaed);--soft:light-dark(#6b4a54,#cfaab3);--wine:light-dark(#6d1235,#5a0e2b);--blush:light-dark(#ffe1e5,#32121e);--link:light-dark(#8f1744,#ffb3c1);--line:light-dark(#e9ccd2,#4d2431);--saffron:#ffb21a}
@@ -32,7 +32,7 @@ nav a{flex:none;color:#fff;text-decoration:none;font-weight:500;font-size:16px;l
 nav a:first-child{font-weight:800;margin-right:auto}
 @media(max-width:620px){nav a:first-child{display:none}}
 </style>
-<nav aria-label="Main"><div class="in"><a href="#top">Anushka Mathur</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#software">Software</a><a href="#talks">Talks</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><div class="in"><a href="#top">Anushka Mathur</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#presentations">Presentations</a><a href="#tools">Survey</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 header{background:var(--wine);color:#fff}
@@ -40,7 +40,7 @@ header .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:
 @media(max-width:700px){header .in{grid-template-columns:minmax(0,1fr)}}
 h1{font-size:clamp(38px,5.4vw,52px);line-height:1.02;font-weight:800;letter-spacing:-.03em}
 .role{font-weight:500;font-size:19px;line-height:1.4;color:#ffd5dc;margin:12px 0 22px}
-.bio p+p{margin-top:12px}
+.bio p+p{margin-top:12px}.bio p a{color:#fff}
 .photo{margin:0;width:100%;max-width:340px;aspect-ratio:4/5;justify-self:end;border-radius:8px;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:700px){.photo{justify-self:start;max-width:200px;order:-1}}
@@ -52,24 +52,38 @@ header .btn{margin-top:26px}
 <div class="bio">
 <h1>Anushka Mathur</h1>
 <p class="role">PhD student, University of Technology Sydney (UTS), Australia</p>
-<p>My PhD research, “Valuing Health Trajectories”, explores how the duration and sequence of health states could be reflected in quality-adjusted life years (QALYs).</p>
-<p>I trained in mathematics and statistics. Before moving to Sydney I worked at IIT Madras on discrete choice experiments and on the design of experiments.</p>
-<p>My interests are discrete choice experiments, health state valuation, health preference research, mathematical and statistical modelling, and health inequalities.</p>
+<p>I am a PhD student at the University of Technology Sydney, supervised by Prof. Deborah Street, Dr. Alice Yu and Dr. Matthijs Versteegh. My research explores how the duration and sequence of health states could be reflected in quality-adjusted life years (QALYs).</p>
+<p>Prior to this, I was a Project Associate at the Walmart Center for Tech Excellence, IIT Madras, where I worked with <a href="https://agrakhi.github.io/">Dr. Rakhi Singh</a> on discrete choice experiments and the design of experiments. I hold an MSc in Statistics from North-Eastern Hill University, where I was awarded the Gold Medal, and a BSc (Honours) in Mathematics from the University of Delhi.</p>
+<p>My research interests include discrete choice experiments, health state valuation, health preference research, mathematical and statistical modelling, and health inequalities.</p>
 <a class="btn" href="Anushka_Mathur_CV.pdf" download>Download CV (PDF)</a>
 </div>
 <div class="photo"><img src="Anushka_Mathur.png" alt="Portrait of Anushka Mathur" width="800" height="1000"></div>
 </div></header>
 
 <style>
-.topics{display:grid;gap:28px}.topics p{margin-top:6px;max-width:68ch}
+.topics{display:grid;gap:44px}.topics h3{font-size:22px;line-height:1.25}.topics p{margin-top:12px;max-width:68ch}.topics .sub{margin-top:4px;color:var(--soft);font-weight:500;font-size:16px}
 </style>
 <section id="research"><div class="in split">
 <h2>Research</h2>
 <div class="topics">
-<div><h3>Valuing health trajectories</h3><p>My PhD topic is “Valuing Health Trajectories: Developing a Framework for Duration and Sequence-Adjusted Quality-Adjusted Life Years”. QALYs combine how long people live with how good their health is. I am interested in whether it also matters how long each state lasts, and in what order states occur.</p><p>My supervisors are Prof. Deborah Street (principal supervisor), Dr. Alice Yu (co-supervisor) and Dr. Matthijs Versteegh (external supervisor).</p></div>
-<div><h3>Preferences for going digital</h3><p>At IIT Madras I worked with <a href="https://agrakhi.github.io/">Dr. Rakhi Singh</a> on a discrete choice experiment about the digitalisation preferences of Indian manufacturing micro, small and medium-sized enterprises (MSMEs). In a second study, we developed a digital readiness index and improvement scenarios for Indian MSMEs.</p></div>
-<div><h3>Inequality in water, sanitation and hygiene</h3><p>With Prof. T.K. Chakrabarty, I used national household survey data to study who is left out of hygiene coverage in India, and decomposed the socio-economic inequality behind the gap.</p></div>
-<div><h3>Quantile-based distributions</h3><p>With Dr. Dreamlee Sharma, I worked on estimating parameters by maximising the log-likelihood with the Nelder–Mead algorithm.</p></div>
+<div><h3>Valuing health trajectories</h3><p class="sub">PhD research, University of Technology Sydney</p>
+<p>QALYs are widely used in health economics to compare the benefits of treatments. They combine the quality and length of life by weighting the time spent in each health state by its value and summing over time.</p>
+<p>The basic QALY model assumes that the value of a health state does not depend on how long it lasts. It also assumes that, before discounting, the order in which health states occur does not affect the total. An improving and a declining health trajectory can therefore yield the same number of QALYs, even if people do not regard them as equivalent.</p>
+<p>My PhD project, “Valuing Health Trajectories: Developing a Framework for Duration and Sequence-Adjusted Quality-Adjusted Life Years”, examines these assumptions. It explores preferences over health states that differ in duration and sequence, and how such preferences could be incorporated into the calculation of QALYs.</p></div>
+
+<div><h3>Digitalisation of Indian MSMEs</h3><p class="sub">“Charting the Digital Pathway for Indian MSMEs”, IIT Madras</p>
+<p>This project studied the adoption of digital technology by micro, small and medium-sized enterprises (MSMEs) in India. With Dr. Rakhi Singh, I conducted a discrete choice experiment to examine the factors that influence the digitalisation preferences of manufacturing MSMEs. In such an experiment, respondents choose between alternatives described by a set of attributes, and their choices are used to estimate the relative importance of each attribute.</p>
+<p>In a second study, we developed a digital readiness index and stage-specific improvement scenarios for Indian MSMEs. This work has been accepted for publication in <em>SN Business &amp; Economics</em>. We also developed an <a href="#tools">online survey</a> that provides enterprises with their digital readiness score.</p></div>
+
+<div><h3>Revision of Indian Standards on design of experiments and ANOVA</h3><p class="sub">Bureau of Indian Standards (BIS) project, IIT Madras</p>
+<p>During my final six months at IIT Madras, I worked with Dr. Rakhi Singh on the revision of Indian national standards on the design of experiments and analysis of variance (ANOVA), and drafted the revised documents. These standards provide guidance on planning experiments and analysing the resulting data.</p></div>
+
+<div><h3>Clean hands, unequal chances: inequality in access to hygiene in India</h3><p class="sub">Master’s research, North-Eastern Hill University</p>
+<p>With Prof. T.K. Chakrabarty, I examined socio-economic inequality in access to handwashing facilities with soap and water, using nationally representative data from the Multiple Indicator Survey (MIS) 2020–21. A decomposition analysis identified household wealth, education and toilet access as the primary contributors to the shortfall in hygiene coverage. The findings are published in <a href="https://doi.org/10.1186/s12982-025-01305-y"><em>Discover Public Health</em></a>.</p>
+<p>Prof. Chakrabarty also supervised my master’s thesis, “Statistical Methods in Evidence-Based Policy-Making: A Study of Selected SDG Indicators from India’s MIS 2020–21”, which applied statistical methods to selected Sustainable Development Goal (SDG) indicators.</p></div>
+
+<div><h3>Parameter estimation for quantile-based distributions</h3><p class="sub">Research internship, University of Delhi</p>
+<p>With Dr. Dreamlee Sharma, I worked on maximum likelihood estimation for distributions defined through their quantile functions. As the density of such distributions often has no closed form, we used the Nelder–Mead algorithm to maximise the log-likelihood numerically.</p></div>
 </div>
 </div></section>
 
@@ -87,30 +101,27 @@ h3.g{color:var(--link);margin-bottom:14px}.pubs b{display:block;line-height:1.35
 <ul class="pubs"><li><b>WASH Deprivation across Socio-Economic and Demographic Groups: Insights from MIS 2020 Household Data</b>Mathur, A. &amp; Chakrabarty, T.K. (2025). <em>Proceedings of the 18th National Seminar of National Statistics Office</em>, Goa University, Panaji.</li></ul>
 <h3 class="g">Submitted manuscripts</h3>
 <ul class="pubs">
-<li><b>Factors Influencing Digitalization Preferences Among Indian Manufacturing MSMEs</b>Mathur, A. &amp; Singh, R. Submitted June 2026.</li>
+<li><b>Factors Influencing Digitalization Preferences Among Indian Manufacturing MSMEs</b>Mathur, A. &amp; Singh, R. Submitted December 2026.</li>
 <li><b>Estimating the Parameters of Quantile-Based Distributions</b>Mathur, A. &amp; Sharma, D. Submitted May 2026.</li>
 </ul>
 </div>
 </div></section>
 
-<style>
-.std{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:22px;font-weight:800;font-size:clamp(22px,2.6vw,28px);line-height:1.15;color:var(--link)}
-</style>
-<section id="software"><div class="in split">
-<h2>Software and standards</h2>
-<div>
-<h3>R Shiny apps for design of experiments and ANOVA</h3>
-<p style="margin-top:6px;max-width:68ch">In a two-person team with Dr. Rakhi Singh, I drafted the revised versions of four Bureau of Indian Standards (BIS) documents on design of experiments and analysis of variance. I also developed interactive Shiny apps in R that carry out the analyses according to these standards.</p>
-<div class="std"><span>IS 10427 Part 1</span><span>IS 10427 Part 2</span><span>IS 7600</span><span>IS 12347</span></div>
-</div>
-</div></section>
-
-<section id="talks" class="tint"><div class="in split">
-<h2>Talks</h2>
+<section id="presentations"><div class="in split">
+<h2>Conference presentations</h2>
 <ul class="pubs">
 <li><b>WASH Deprivation across Socio-Economic and Demographic Groups: Insights from MIS 2020 Household Data</b>18th National Seminar of National Statistics Office, Goa University, Panaji, India. 8–9 April 2025.</li>
 <li><b>Multidimensional Inequities in WASH Access: Socioeconomic and Demographic Insights from MIS 2020</b>International Conference on Advances of Interdisciplinary Statistics and Applications in AI &amp; ML (AISAAM-2025), NEHU, Shillong, India. 21–23 February 2025.</li>
 </ul>
+</div></section>
+
+<section id="tools" class="tint"><div class="in split">
+<h2>Survey tool</h2>
+<div>
+<h3>Digital Readiness Survey for MSMEs</h3>
+<p style="margin-top:8px;max-width:68ch">Dr. Rakhi Singh and I jointly developed this online survey as an R Shiny application, with support from the Walmart Center for Tech Excellence, IIT Madras. Participating enterprises receive a digital readiness score, a comparison with industry benchmarks, and recommendations and resources for digital adoption. The survey is intended for MSMEs only.</p>
+<a class="btn" style="margin-top:20px" href="https://wcte-iitm-digital-readiness.shinyapps.io/dri_app/">Take the survey</a>
+</div>
 </div></section>
 
 <style>
@@ -147,6 +158,7 @@ footer small{display:block;font-size:14px;color:#ffd5dc;margin-top:14px}
 <footer id="contact"><div class="in split">
 <h2>Contact</h2>
 <div>
+<p style="margin-bottom:8px">I welcome enquiries and opportunities for research collaboration.</p>
 <p>Email: <a href="mailto:Anushka.Mathur@student.uts.edu.au">Anushka.Mathur@student.uts.edu.au</a></p>
 <p>ORCID: <a href="https://orcid.org/0009-0008-4818-4570">0009-0008-4818-4570</a></p>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/anushka-mathur-7253642a1">Anushka Mathur</a></p>
@@ -158,7 +170,7 @@ footer small{display:block;font-size:14px;color:#ffd5dc;margin-top:14px}
 <script>
 {
 // On an ordinary website the CV links work by themselves. Inside claude.ai, files are saved through its downloads feature.
-const links=[...document.querySelectorAll('.btn')],msg=document.getElementById('dlmsg');
+const links=[...document.querySelectorAll('a[download]')],msg=document.getElementById('dlmsg');
 if(window.claude?.use){
   let dl;
   const ready=claude.use('downloads').then(d=>{dl=d;if(!d)links.forEach(a=>a.hidden=true)}).catch(()=>links.forEach(a=>a.hidden=true));
