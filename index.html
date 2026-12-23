@@ -31,7 +31,7 @@ nav a{flex:none;color:#fff;text-decoration:none;font-weight:500;font-size:16px;l
 nav a:first-child{font-weight:800;margin-right:auto}
 @media(max-width:620px){nav a:first-child{display:none}}
 </style>
-<nav aria-label="Main"><div class="in"><a href="#top">Anushka Mathur</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#presentations">Presentations</a><a href="#tools">Survey</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><div class="in"><a href="#top">Anushka Mathur</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#presentations">Presentations</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 header{background:var(--wine);color:#fff}
@@ -42,6 +42,7 @@ h1{font-size:clamp(38px,5.4vw,52px);line-height:1.02;font-weight:800;letter-spac
 .bio p+p{margin-top:12px}.bio p a{color:#fff}
 .photo{margin:0;width:100%;max-width:340px;aspect-ratio:4/5;justify-self:end;border-radius:8px;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:701px){.photo{margin-right:-2.5vw}}
 @media(max-width:700px){.photo{justify-self:start;max-width:200px;order:-1}}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;background:var(--saffron);color:#2a1018;font-weight:700;text-decoration:none}.btn:hover{background:#ffc655}
 header .btn{margin-top:26px}
@@ -52,7 +53,7 @@ header .btn{margin-top:26px}
 <h1>Anushka Mathur</h1>
 <p class="role">PhD student, University of Technology Sydney (UTS), Australia</p>
 <p>I am a PhD student at the University of Technology Sydney, supervised by Prof. Deborah Street, Dr. Alice Yu and Dr. Matthijs Versteegh. My research explores how the duration and sequence of health states could be reflected in quality-adjusted life years (QALYs).</p>
-<p>Prior to this, I was a Project Associate at the Indian Institue of Technolopgy Madras, where I worked under the supervision of <a href="https://agrakhi.github.io/">Dr. Rakhi Singh</a> on discrete choice experiments (DCEs) and the design of experiments. I hold an MSc in Statistics from North-Eastern Hill University, where I was awarded the Gold Medal, and a BSc (Honours) in Mathematics from the University of Delhi.</p>
+<p>Prior to this, I was a Project Associate at the Indian Institute of Technology Madras, where I worked under the supervision of <a href="https://agrakhi.github.io/">Dr. Rakhi Singh</a> on discrete choice experiments (DCEs) and the design of experiments. I hold an MSc in Statistics from North-Eastern Hill University, where I was awarded the Gold Medal, and a BSc (Honours) in Mathematics from the University of Delhi.</p>
 <p>My current research interests include DCEs, health state valuation, health preference research, mathematical and statistical modelling, and health inequalities.</p>
 <a class="btn" href="Anushka_Mathur_CV.pdf" download>Download CV (PDF)</a>
 </div>
@@ -72,7 +73,7 @@ header .btn{margin-top:26px}
 
 <div><h3>Digitalisation of Indian MSMEs</h3><p class="sub">“Charting the Digital Pathway for Indian MSMEs”, IIT Madras</p>
 <p>This project studied the adoption of digital technology by micro, small and medium-sized enterprises (MSMEs) in India. With Dr. Rakhi Singh, I conducted a DCE to examine the factors that influence the digitalisation preferences of manufacturing MSMEs. In such an experiment, respondents choose between alternatives described by a set of attributes, and their choices are used to estimate the relative importance of each attribute.</p>
-<p>Under the same project, We also developed a digital readiness index and stage-specific improvement scenarios for Indian MSMEs. This work has been accepted for publication in <em>SN Business &amp; Economics</em>. Moreover, we developed an <a href="#tools">online survey</a> that provides enterprises with their digital readiness score.</p></div>
+<p>Under the same project, we also developed a digital readiness index and stage-specific improvement scenarios for Indian MSMEs. This work has been accepted for publication in <em>SN Business &amp; Economics</em>. Moreover, we developed an online survey that provides enterprises with their digital readiness score. If you represent an MSME, you are welcome to <a href="https://wcte-iitm-digital-readiness.shinyapps.io/dri_app/">try the survey</a>.</p></div>
   
 <div><h3>Revision of Indian Standards on design of experiments and ANOVA</h3><p class="sub">Bureau of Indian Standards (BIS) and IIT Madras</p>
 <p>During my final six months at IIT Madras, I worked with Dr. Rakhi Singh on the review of Indian national standards on the design of experiments and analysis of variance (ANOVA), and drafted the revised documents. These standards provide guidance on planning experiments and analysing the resulting data.</p></div>
@@ -114,22 +115,13 @@ h3.g{color:var(--link);margin-bottom:14px}.pubs b{display:block;line-height:1.35
 </ul>
 </div></section>
 
-<section id="tools" class="tint"><div class="in split">
-<h2>Survey tool</h2>
-<div>
-<h3>Digital Readiness Survey for MSMEs</h3>
-<p style="margin-top:8px;max-width:68ch">Dr. Rakhi Singh and I jointly developed this online survey as an R Shiny application, with support from the Walmart Center for Tech Excellence, IIT Madras. Participating enterprises receive a digital readiness score, a comparison with industry benchmarks, and recommendations and resources for digital adoption. The survey is intended for MSMEs only.</p>
-<a class="btn" style="margin-top:20px" href="https://wcte-iitm-digital-readiness.shinyapps.io/dri_app/">Take the survey</a>
-</div>
-</div></section>
-
 <style>
 .cv{display:grid;gap:0}.cv div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:2px 24px;padding-block:16px;border-top:1px solid var(--line)}
 .cv time{grid-row:span 2;font-weight:500;color:var(--soft)}.cv p{grid-column:2}.cv h3+p{color:var(--ink)}
 @media(max-width:520px){.cv div{grid-template-columns:minmax(0,1fr)}.cv p{grid-column:1}.cv time{grid-row:auto}}
 .cv+h3{margin-top:36px}
 </style>
-<section id="cv"><div class="in split">
+<section id="cv" class="tint"><div class="in split">
 <div><h2>CV</h2><a class="btn" style="margin-top:18px" href="Anushka_Mathur_CV.pdf" download>Download CV (PDF)</a><p class="soft" id="dlmsg" role="status"></p></div>
 <div>
 <h3 class="g">Education</h3>
